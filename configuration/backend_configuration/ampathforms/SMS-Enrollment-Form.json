@@ -1,0 +1,127 @@
+{
+  "name": "SMS Enrollment Form",
+  "version": "4.0.0",
+  "description": "SMS Enrollment Form",
+  "encounter": "SMS Enrollment Form",
+  "encounterType": "05fa932f-4203-43c9-8985-60f2bea8a773",
+  "uuid": "c2ec62ba-3897-4244-8062-c1c8bd2c0dce",
+  "processor": "EncounterFormProcessor",
+  "published": true,
+  "retired": false,
+  "pages": [
+    {
+      "label": "SMS Enrollment Form",
+      "sections": [
+        {
+          "label": "Enrollment",
+          "isExpanded": "true",
+          "questions": [
+            {
+              "label": "Date of Enrollment",
+              "type": "encounterDatetime",
+              "required": "true",
+              "id": "encounterDate",
+              "datePickerFormat": "calendar",
+              "questionOptions": {
+                "rendering": "date"
+              },
+              "validators": [
+                {
+                  "type": "date",
+                  "allowFutureDates": "false"
+                }
+              ]
+            },
+            {
+              "label": "Preferred Communication Media",
+              "type": "obs",
+              "required": "true",
+              "id": "preferredMedia",
+              "questionOptions": {
+                "rendering": "checkbox",
+                "concept": "928c4617-436e-44b3-91c3-725cb1c910c0",
+                "answers": [
+                  {
+                    "concept": "4c1e5822-f5ec-4f73-884c-1641734799f6",
+                    "label": "SMS"
+                  },
+                  {
+                    "concept": "c085acef-9949-477c-abe7-45d3ac19650f",
+                    "label": "WhatsApp"
+                  }
+                ]
+              },
+              "validators": []
+            },
+            {
+              "label": "SMS Telephone Number",
+              "type": "obs",
+              "required": "true",
+              "id": "smsPhoneNumber",
+              "questionOptions": {
+                "rendering": "text",
+                "concept": "0593abe7-6658-43c3-ab53-a714a761de55"
+              },
+              "validators": [
+                {
+                  "type": "js_expression",
+                  "failsWhenExpression": "doesNotMatchExpression('^256[0-9]{9}$', myValue)",
+                  "message": "Please enter a valid SMS telephone number like 256712345678"
+                }
+              ],
+              "hide": {
+                "hideWhenExpression": "!arrayContains(preferredMedia, ['4c1e5822-f5ec-4f73-884c-1641734799f6'])"
+              }
+            },
+            {
+              "label": "Preferred WhatsApp Telephone Number",
+              "type": "obs",
+              "required": "true",
+              "id": "preferredWhatsAppTelephoneNumber",
+              "questionOptions": {
+                "rendering": "text",
+                "concept": "cb845f43-6ae9-478c-a26b-1596d3aa61b3"
+              },
+              "validators": [
+                {
+                  "type": "js_expression",
+                  "failsWhenExpression": "doesNotMatchExpression('^256[0-9]{9}$', myValue)",
+                  "message": "Please enter a valid WhatsApp telephone number like 256712345678"
+                }
+              ],
+              "hide": {
+                "hideWhenExpression": "!arrayContains(preferredMedia, ['c085acef-9949-477c-abe7-45d3ac19650f'])"
+              }
+            },
+            {
+              "label": "Reminder Types",
+              "type": "obs",
+              "required": "false",
+              "id": "smsReminderTypes",
+              "questionOptions": {
+                "rendering": "checkbox",
+                "concept": "66ba3fca-5d96-42a0-9dcf-a4f20bf33c19",
+                "answers": [
+                  {
+                    "concept": "d102f003-b0aa-4706-978d-239c8f1fc3f6",
+                    "label": "HIV Appointment Reminder"
+                  },
+                  {
+                    "concept": "a81dd50d-79d5-4033-8023-00b402a3e04b",
+                    "label": "Non Suppressed Reminder"
+                  },
+                  {
+                    "concept": "a9e4b4d0-d40b-4770-956d-d154ad2a2ed8",
+                    "label": "Due for Viral Load"
+                  }
+                ]
+              },
+              "validators": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "referencedForms": []
+}
