@@ -117,6 +117,25 @@
                 ]
               },
               "validators": []
+            },
+            {
+              "type": "obs",
+              "questionOptions": {
+                "rendering": "select",
+                "concept": "5b407b42-a7e2-11ed-afa1-0242ac120002",
+                "answers": [
+                  {
+                    "concept": "5b4078fe-a7e2-11ed-afa1-0242ac120002",
+                    "label": "ENGLISH"
+                  },
+                  {
+                    "concept": "5b407f8e-a7e2-11ed-afa1-0242ac120002",
+                    "label": "Luganda"
+                  }
+                ]
+              },
+              "id": "preferedLanguage",
+              "label": "Preferred Language"
             }
           ]
         }
