@@ -1,0 +1,40 @@
+Uuid,privilege name,description
+bc7878fa-8771-4716-b2b4-4c25a201ce09,Adjust Cashier Bills,Allows adjusting cashier bills
+bc7878fa-8771-4716-b2b4-4c25a201ce10,App: Access Cashier Tasks,Access to cashier tasks app
+bc7878fa-8771-4716-b2b4-4c25a201ce12,App: View Cashier App,Access to view cashier app
+bc7878fa-8771-4716-b2b4-4c25a201ce37,Approve Bill Discounts,Able to approve or reject pending bill discounts
+bc7878fa-8771-4716-b2b4-4c25a201ce39,Approve Bill Refunds,Able to approve or reject pending bill refund requests
+bc7878fa-8771-4716-b2b4-4c25a201ce40,Complete Bill Refunds,Able to record completion of an approved refund (cash or electronic disbursement)
+bc7878fa-8771-4716-b2b4-4c25a201ce33,Delete Cashier Bills,Able to delete cashier bills
+bc7878fa-8771-4716-b2b4-4c25a201ce36,Manage Bill Discounts,Able to apply and manage discounts on bills
+bc7878fa-8771-4716-b2b4-4c25a201ce44,Manage Billable Services,Able to add/edit/retire billable services
+bc7878fa-8771-4716-b2b4-4c25a201ce13,Manage Billing,Manage all billing-related actions
+bc7878fa-8771-4716-b2b4-4c25a201ce14,Manage Cashier Bills,Allows managing cashier bills
+bc7878fa-8771-4716-b2b4-4c25a201ce47,Manage Cashier Item Prices,Able to add/edit/retire cashier item prices
+bc7878fa-8771-4716-b2b4-4c25a201ce15,Manage Cashier Metadata,Allows managing metadata for cashier
+bc7878fa-8771-4716-b2b4-4c25a201ce16,Manage Cashier Timesheets,Allows managing cashier timesheets
+bc7878fa-8771-4716-b2b4-4c25a201ce29,Manage Patient Billing,Allows managing patient billing
+bc7878fa-8771-4716-b2b4-4c25a201ce41,Manage Payment Modes,Able to add/edit/retire payment modes
+bc7878fa-8771-4716-b2b4-4c25a201ce46,Purge Billable Services,Able to purge billable services
+bc7878fa-8771-4716-b2b4-4c25a201ce18,Purge Cashier Bills,Allows purging cashier bills
+bc7878fa-8771-4716-b2b4-4c25a201ce49,Purge Cashier Item Prices,Able to purge cashier item prices
+bc7878fa-8771-4716-b2b4-4c25a201ce19,Purge Cashier Metadata,Allows purging cashier metadata
+bc7878fa-8771-4716-b2b4-4c25a201ce20,Purge Cashier Timesheets,Allows purging cashier timesheets
+bc7878fa-8771-4716-b2b4-4c25a201ce43,Purge Payment Modes,Able to purge payment modes
+bc7878fa-8771-4716-b2b4-4c25a201ce34,Refund Money,Able to create/adjust a bill so that it refunds money.
+bc7878fa-8771-4716-b2b4-4c25a201ce35,Reprint Receipt,Able to print bill receipts more than once.
+bc7878fa-8771-4716-b2b4-4c25a201ce38,Request Bill Refunds,Able to raise a refund request against a paid bill
+bc7878fa-8771-4716-b2b4-4c25a201ce21,Task: Adjust Cashier Bills,Task privilege to adjust cashier bills
+bc7878fa-8771-4716-b2b4-4c25a201ce22,Task: Cashier Timesheets,Task privilege to manage timesheets
+bc7878fa-8771-4716-b2b4-4c25a201ce32,Task: Create new bill,Able to access bill page
+bc7878fa-8771-4716-b2b4-4c25a201ce23,Task: Manage Cashier Metadata,Task privilege to manage cashier metadata
+bc7878fa-8771-4716-b2b4-4c25a201ce24,Task: Manage Cashier Module,Task privilege to manage cashier module
+bc7878fa-8771-4716-b2b4-4c25a201ce25,Task: View Cashier Reports,Task privilege to view cashier reports
+bc7878fa-8771-4716-b2b4-4c25a201ce31,View Bill Discounts,Able to view bill discounts
+bc7878fa-8771-4716-b2b4-4c25a201ce30,View Bill Refunds,Able to view bill refunds
+bc7878fa-8771-4716-b2b4-4c25a201ce45,View Billable Services,Able to view billable services
+bc7878fa-8771-4716-b2b4-4c25a201ce26,View Cashier Bills,Allows viewing cashier bills
+bc7878fa-8771-4716-b2b4-4c25a201ce48,View Cashier Item Prices,Able to view cashier item prices
+bc7878fa-8771-4716-b2b4-4c25a201ce27,View Cashier Metadata,Allows viewing cashier metadata
+bc7878fa-8771-4716-b2b4-4c25a201ce28,View Cashier Timesheets,Allows viewing cashier timesheets
+bc7878fa-8771-4716-b2b4-4c25a201ce42,View Payment Modes,Able to view payment modes
